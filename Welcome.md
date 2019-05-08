@@ -1,5 +1,3 @@
-# Welcome
-
 Welcome to the wiki for **Todo App**!
 
 The Todo App is a handy online tool that can be used to create, track and organize all of your to-do list needs. In a busy world like this, staying organized can help you prioritize, visualize your goals and achieve more, while feeling less overwhelmed. Todo App is the modern tool to help you have a better life!
