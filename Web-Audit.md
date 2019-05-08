@@ -10,11 +10,11 @@ By performing this audit we will be able to measure the progress of the newest v
 ### Overview
 Looking at the overall audit results for the competitor, we can see that their *Performance* score is fairly poor. The other main categories are also quite low, the most concerning being *Accessibility*. We will look at each of these areas individually and see what is causing this, and what potential things to avoid with our own app.
 
-IMAGE
+<img src="https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/blob/master/wiki_images/1_Comp_overall.png" width="500">
 
 The initial thing to note here, is that **First Meaningful Paint** does not occur until 3.0s into the load. Also that **Time to Interactive** does not occur until 6.8s, and **Estimated Input Latency** taking 140ms. This is asking a lot of users, who have short attention spans and may very well leave the site before using its functionality. There are some simple things that can be addressed to correct some of these issues.
 
-IMAGE
+<img src="https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/blob/master/wiki_images/2_Comp_perf.png" width="500">
 
 
 ### Performance
@@ -25,7 +25,7 @@ IMAGE
 * **Public caching** could be used, by setting all images, icons and favicons headers to allow for public caching and also serve them in next-gen formats.
 * **Minifying** the code prior to uploading to the server would make the download speed faster.
 
-IMAGE
+<img src="https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/blob/master/wiki_images/3_Comp_perf_opps.png" width="500">
 
 ### Accessibility
 
@@ -50,11 +50,11 @@ IMAGE
 
 Looking at the audit scores of our app, we can see that our *Performance* score is quite high, but that the remaining three categories could use some work. 
 
-IMAGE
+<img src="https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/blob/master/wiki_images/1_Orig_Overall.png" width="500">
 
 Our **First Meaningful Paint** occurs at 1.7s, which is nicely under the recommended 2s guideline for current UX standards. **Time To Interactive** also comes in at 1.7s. And our **Estimated Input Latency** is only 10ms, which is quite short when compared with our competitor app. This is due in part to the fact that our app has much less functionality at this time however.
 
-IMAGE
+<img src="https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/blob/master/wiki_images/2_Orig_Perf.png" width="500">
 
 Let’s make some improvements where we can, and perform another audit.
 
@@ -64,7 +64,7 @@ Let’s make some improvements where we can, and perform another audit.
 ### Overview
 After making some improvements, we can see that our scores have greatly increased. We have near perfect scores in all categories. Let’s look at what was done to improve our app’s performance, and what we can keep in mind for the future as we scale up.
 
-IMAGE
+<img src="https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/blob/master/wiki_images/1_UpdatedApp_overall.png" width="500">
 
 ### Performance
 
