@@ -1,5 +1,3 @@
-# User Guide
-
 The **Todo App** is your solution to staying organized in a busy world. Make, edit, track and manage all of your to-dos in one convenient location.
 
 **Let’s get started!**
