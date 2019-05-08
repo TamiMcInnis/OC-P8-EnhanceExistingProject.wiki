@@ -37,7 +37,4 @@
 * [The Competitor](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit#the-competitor "The Competitor")
 * [Todo App - Original](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit#overview "Todo App - Original")
 * [Todo App - Updated](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit#todo-app-1 "Todo App - Updated")
-
-***
-
-### [Summary](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit#summary "Summary")
+* [Summary](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit#summary "Summary")
