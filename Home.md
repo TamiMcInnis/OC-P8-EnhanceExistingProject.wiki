@@ -7,6 +7,7 @@ The Todo App is a handy online tool that can be used to create, track and organi
 For guides see below:
 * **User Guide** can be found [here](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/User-Guide "User Guide").
 * **Technical Documentation** can be found [here](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Technical-Documentation "Technical Documentation").
+* **Bug Fixes** can be found [here](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Bug-Fixes "Bug Fixes")
 * **Performance Audits** can be found [here](link "Performance Audit").
 
 Alternatively, you can navigate through the index column on the right.
