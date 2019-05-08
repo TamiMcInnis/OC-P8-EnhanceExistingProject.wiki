@@ -1,6 +1,6 @@
 ## Table of Contents
 
-### [Welcome](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki "Welcome")
+### [Welcome](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Welcome "Welcome")
 
 ***
 
