@@ -103,4 +103,6 @@ After making some improvements to the original version of our app, the Web Perfo
 •	Keep up with current accessibility standards to include all users.
 
 
+***
+
 *All tests have been performed in a 3G throttled Desktop environment*
