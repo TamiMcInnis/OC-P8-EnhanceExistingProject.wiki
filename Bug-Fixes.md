@@ -1,0 +1,23 @@
+There were two **bugs** in the provided code to find and correct. 
+
+## Bug #1
+The first bug was a simple spelling mistake in defining a method. The resulting error was that any place that this method called would return an undefined error, as the code was looking for the incorrect spelling as the name of the method. Note in the original code below, that the first method defined is `.adddItem` as opposed to `.addItem`.
+
+This bug was found and corrected quite easily, so that now when the method is called it produces the results expected.
+
+**Original code**
+
+
+
+**Updated code**
+
+
+## Bug #2
+
+The next bug was in a function that produced IDs for each to-do item in the list as they were created. These IDs are imperative for the app to be able to find existing to-do tasks whenever a user wishes to edit, check off or delete an existing item. The problem with the existing code was that it created IDs by random number generation, which could result in duplicate IDs.
+
+**Original code**
+
+
+
+**Updated code**
