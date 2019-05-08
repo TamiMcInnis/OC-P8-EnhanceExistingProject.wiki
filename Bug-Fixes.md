@@ -7,11 +7,11 @@ This bug was found and corrected quite easily, so that now when the method is ca
 
 **Original code**
 
-
+<img src="https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/blob/master/wiki_images/Bug1_originalCode.png" width="500">
 
 **Updated code**
 
-
+<img src="https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/blob/master/wiki_images/Bug1_updatedCode.png" width="500">
 
 ## Bug #2
 
@@ -21,6 +21,8 @@ This was corrected by replacing the random number generation with a simple globa
 
 **Original code**
 
-
+<img src="https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/blob/master/wiki_images/Bug2_originalCode.png" width="500">
 
 **Updated code**
+
+<img src="https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/blob/master/wiki_images/Bug2_updatedCode.png" width="500">
