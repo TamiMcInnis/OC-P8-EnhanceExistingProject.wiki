@@ -2,8 +2,6 @@
 
 ### [Home](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Home "Home")
 
-***
-
 ### [User Guide](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/User-Guide "User Guide")
 * [Creating a new to-do](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/User-Guide#creating-a-new-to-do-item "Creating a new to-do")
 * [Checking off items](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/User-Guide#checking-off-items "Checking off items")
@@ -14,8 +12,6 @@
 * [Deleting an item](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/User-Guide#deleting-an-item "Deleting an item")
 * [Deleting all items](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/User-Guide#deleting-all-completed-items "Deleting all items")
 
-***
-
 ### [Technical Documentation](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Technical-Documentation "")
 * [MVC](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Technical-Documentation#mvc "MVC")
 * [view.js](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Technical-Documentation#viewjs "view.js")
@@ -24,13 +20,9 @@
 * [store.js](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Technical-Documentation#storejs "store.js")
 * [template.js](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Technical-Documentation#templatejs "template.js")
 
-***
-
 ### [Bug Fixes](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Bug-Fixes "Bug fixes")
 * [Bug 1](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Bug-Fixes#bug-1 "Bug 1")
 * [Bug 2](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Bug-Fixes#bug-2 "")
-
-***
 
 ### [Web Audit](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit "Web audit")
 * [Intro](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit#intro "Intro")
