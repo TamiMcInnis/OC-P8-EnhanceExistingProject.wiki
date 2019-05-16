@@ -41,3 +41,5 @@ You can remove any item in your list, whether active or complete, by hovering ov
 At any point you can delete all of your completed to-do items at once. To do this, click on the Clear Completed button in the bottom right corner of the app. This will remove all items that are marked as complete. In the same manner as deleting an individual item, once the completed items have been deleted, they cannot be restored.
 
 <img src="https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/blob/master/wiki_images/ClearCompleted.png" width="500">
+
+### Now you're ready to get organized!
